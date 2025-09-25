@@ -1,0 +1,6 @@
+.bg{
+    background-image: url(./assets/banner.jpg) linear-gradient(to left , rgba(0, 0, 0, 0.317), rgba(0, 0, 0, 0.419));
+    background-size: cover;
+    background-position: center;
+    /* background-attachment: fixed; */
+}
